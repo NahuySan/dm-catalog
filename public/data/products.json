@@ -708,7 +708,7 @@
     "name": "Maple Huevo Campero",
     "priceUnidad": 4900.0,
     "priceCantidad": 0,
-    "priceOferta": 4490.0,
+    "priceOferta": null,
     "description": "Otros",
     "image": "img/Alimentos/otros/huevo.jpg",
     "category": "Comestibles",
